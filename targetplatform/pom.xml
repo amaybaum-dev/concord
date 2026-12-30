@@ -53,7 +53,7 @@
         <javax.mail.version>1.6.2</javax.mail.version>
         <javax.validation.version>1.1.0.Final</javax.validation.version>
         <javax.ws.rs.version>1.0.1.Final</javax.ws.rs.version>
-        <javers.version>3.11.1</javers.version>
+        <javers.version>6.6.3</javers.version>
         <jaxb.version>2.3.0.1</jaxb.version>
         <jetty.version>9.4.26.v20200117</jetty.version>
         <jgit.version>5.2.0.201812061821-r</jgit.version> <!-- updating requires some changes in how the auth is set up in ITs -->
